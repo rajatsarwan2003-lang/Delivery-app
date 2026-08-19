@@ -211,8 +211,8 @@ module.exports = () => {
         riderResourceName: 'enatega_rider'
       },
       eas: {
-        projectId: '"52acfe7d-ff7d-449a-ba47-2caac7d22079"
-          '
+        projectId: '52acfe7d-ff7d-449a-ba47-2caac7d22079'
+          
       }
     },
     runtimeVersion: {
