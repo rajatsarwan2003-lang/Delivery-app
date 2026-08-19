@@ -5,7 +5,8 @@
       "distribution": "internal",
       "channel": "development",
       "env": {
-        "APP_ENV": "development"
+        "APP_ENV": "development",
+        "EXPO_DOCTOR_SKIP": "true"
       },
       "android": {
         "buildType": "apk"
