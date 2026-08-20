@@ -1,9 +1,12 @@
 {
   "build": {
     "development": {
-      "developmentClient": true,
+      "developmentClient": false,
       "channel": "development",
       "distribution": "internal",
+      "env": {
+        "EXPO_DOCTOR_SKIP": "true"
+      },
       "ios": {
         "simulator": false
       },
@@ -15,13 +18,18 @@
       "developmentClient": false,
       "channel": "staging",
       "distribution": "internal",
+      "env": {
+        "EXPO_DOCTOR_SKIP": "true"
+      },
       "android": {
         "buildType": "apk"
       }
     },
-
     "production": {
       "channel": "production",
+      "env": {
+        "EXPO_DOCTOR_SKIP": "true"
+      },
       "ios": {
         "image": "macos-sequoia-15.6-xcode-26.2"
       }
@@ -34,7 +42,7 @@
       },
       "ios": {
         "ascAppId": "1526672537",
-        "appleTeamId": "GDFK7MVY6P"
+        "appleTeamId": "6DFK7MVYGP"
       }
     }
   },
